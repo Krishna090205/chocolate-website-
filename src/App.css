@@ -1,0 +1,100 @@
+#root {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+  background-color: var(--secondary-color);
+  min-height: 100vh;
+}
+
+.app {
+  background-color: var(--secondary-color);
+  min-height: 100vh;
+  color: var(--text-color);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.app-header {
+  padding: 2rem;
+  background-color: var(--primary-color);
+  color: var(--secondary-color);
+  border-radius: 12px;
+  margin-bottom: 2rem;
+  box-shadow: 0 4px 12px var(--shadow-color);
+}
+
+.header-content {
+  text-align: center;
+}
+
+.site-title {
+  margin: 0;
+  font-size: 3rem;
+  font-weight: bold;
+  color: #98FB98; /* Pista green color */
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.site-subtitle {
+  margin: 0.5rem 0 1rem 0;
+  font-size: 1.2rem;
+  font-weight: 300;
+}
+
+.nav {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1rem;
+  flex-wrap: wrap;
+}
+
+.nav button {
+  background-color: var(--button-bg);
+  color: var(--text-color);
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  min-width: 80px;
+  font-weight: 500;
+}
+
+.nav button:hover {
+  background-color: var(--button-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px var(--shadow-color);
+}
+
+.nav button.active {
+  background-color: var(--accent-color);
+  color: white;
+  box-shadow: 0 2px 4px var(--shadow-color);
+}
+
+.app-main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+}
+
+.page {
+  width: 100%;
+  max-width: 1000px;
+  text-align: center;
+  padding: 1rem;
+}
+
+.page h2 {
+  color: var(--primary-color);
+  margin-bottom: 1rem;
+  font-size: 2rem;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
